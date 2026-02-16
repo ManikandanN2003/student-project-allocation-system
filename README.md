@@ -1,109 +1,102 @@
-**🎓 Student Project Allocation System**
+# 🎓 Student Project Allocation System
 
-A web-based application designed to automate and streamline the allocation of academic projects to students, replacing manual and error-prone register-based systems with a secure, efficient digital platform.
+A web-based application developed as a **Final Year UG Project** to automate and streamline the allocation of academic projects to students, replacing manual register-based systems with a secure and efficient digital platform.
 
-**📌 Project Overview**
+---
 
-The Student Project Allocation System enables educational institutions to manage student projects efficiently by aligning student preferences, availability, and project requirements.
-The system ensures fair allocation, improves transparency, and significantly reduces manual workload.
+## 📌 Project Overview
 
-**🚀 Features**
+The **Student Project Allocation System** helps educational institutions manage student project assignments by matching **student preferences, availability, and project requirements**.  
+It ensures fair allocation, improves transparency, and reduces manual effort.
 
-🔐 Secure Admin & User Authentication
+---
 
-📋 Online Project Selection & Preference Submission
+## 🚀 Features
 
-⚙️ Automated Project Allocation Engine
+- 🔐 Secure Admin & User Login
+- 📋 Online Project Selection
+- ⚙️ Automated Project Allocation
+- 🗄️ Centralized MySQL Database
+- 📊 Allocation Reports
+- 💬 Feedback Module
+- 📱 Responsive UI using Bootstrap
 
-🗄️ Centralized MySQL Database
+---
 
-📊 Project Allocation Reports & Monitoring
+## 🛠️ Tech Stack
 
-💬 Feedback Module for students and supervisors
+### Frontend
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
 
-📱 Responsive UI using Bootstrap
+### Backend
+- PHP
 
-**🛠️ Tech Stack**
-**Frontend**
+### Database
+- MySQL
 
-HTML
+### Tools
+- VS Code
+- XAMPP / WAMP
+- Web Browser (Chrome / Firefox)
 
-CSS
+---
 
-JavaScript
+## 🧩 System Modules
 
-Bootstrap
+1. **Login Module**  
+   Secure authentication for administrators and users.
 
-**Backend**
+2. **Project Selection Module**  
+   Students browse projects and submit preferences.
 
-PHP
+3. **Allocation Module**  
+   Automatically assigns projects based on preferences and availability.
 
-**Database**
+4. **Feedback Module**  
+   Enables communication between students and supervisors.
 
-MySQL
+5. **Reporting Module**  
+   Generates allocation summaries and insights.
 
-**Tools**
+---
 
-VS Code
+## 🧪 Testing
 
-XAMPP / WAMP
+- Unit Testing
+- Integration Testing
+- Validation Testing
 
-Web Browser (Chrome / Firefox)
+All modules were tested successfully using real-time data.
 
-**🧩 System Modules**
+---
 
-**Login Module**
+## 📈 Outcome
 
-Secure authentication for administrators and users
+- Reduced manual effort and allocation errors
+- Improved transparency and fairness
+- Enhanced student satisfaction
 
-**Project Selection Module
-**
-Students browse available projects and submit preferences
+---
 
-**Allocation Module**
+## 📷 Screenshots
+(Add screenshots of login page, dashboard, and allocation results here)
 
-Automatically assigns projects based on preferences and availability
+---
 
-**Feedback Module**
+## 🧑‍🎓 Author
 
-Enables communication between students and project supervisors
+**Manikandan N**  
+B.Sc Computer Science with Data Analytics  
+Coimbatore, India  
 
-Reporting Module
+- LinkedIn: https://www.linkedin.com/in/manikandan15n  
+- GitHub: https://github.com/ManikandanN2003  
 
-Generates allocation summaries and performance insights
+---
 
-**🧪 Testing**
+## 📜 License
 
-Unit Testing
-
-Integration Testing
-
-Validation Testing
-
-All modules were tested successfully with real-time data.
-
-**📈 Outcome**
-
-Reduced manual effort and allocation errors
-
-Improved transparency and fairness
-
-Enhanced student satisfaction and project success rate
-
-📷 Screenshots
-
-(Add screenshots of login page, dashboard, allocation result here)
-
-**🧑‍🎓 Author**
-
-Manikandan N
-🎓 B.Sc Computer Science with Data Analytics
-📍 Coimbatore, India
-
-🔗 LinkedIn
-
-💻 GitHub
-
-📜 License
-
-This project is developed for academic purposes and learning.
+This project was developed for **academic and learning purposes**.
