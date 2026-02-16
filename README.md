@@ -1,13 +1,13 @@
-🎓 Student Project Allocation System
+**🎓 Student Project Allocation System**
 
 A web-based application designed to automate and streamline the allocation of academic projects to students, replacing manual and error-prone register-based systems with a secure, efficient digital platform.
 
-📌 Project Overview
+**📌 Project Overview**
 
 The Student Project Allocation System enables educational institutions to manage student projects efficiently by aligning student preferences, availability, and project requirements.
 The system ensures fair allocation, improves transparency, and significantly reduces manual workload.
 
-🚀 Features
+**🚀 Features**
 
 🔐 Secure Admin & User Authentication
 
@@ -23,8 +23,8 @@ The system ensures fair allocation, improves transparency, and significantly red
 
 📱 Responsive UI using Bootstrap
 
-🛠️ Tech Stack
-Frontend
+**🛠️ Tech Stack**
+**Frontend**
 
 HTML
 
@@ -34,15 +34,15 @@ JavaScript
 
 Bootstrap
 
-Backend
+**Backend**
 
 PHP
 
-Database
+**Database**
 
 MySQL
 
-Tools
+**Tools**
 
 VS Code
 
@@ -50,21 +50,21 @@ XAMPP / WAMP
 
 Web Browser (Chrome / Firefox)
 
-🧩 System Modules
+**🧩 System Modules**
 
-Login Module
+**Login Module**
 
 Secure authentication for administrators and users
 
-Project Selection Module
-
+**Project Selection Module
+**
 Students browse available projects and submit preferences
 
-Allocation Module
+**Allocation Module**
 
 Automatically assigns projects based on preferences and availability
 
-Feedback Module
+**Feedback Module**
 
 Enables communication between students and project supervisors
 
@@ -72,7 +72,7 @@ Reporting Module
 
 Generates allocation summaries and performance insights
 
-🧪 Testing
+**🧪 Testing**
 
 Unit Testing
 
@@ -82,7 +82,7 @@ Validation Testing
 
 All modules were tested successfully with real-time data.
 
-📈 Outcome
+**📈 Outcome**
 
 Reduced manual effort and allocation errors
 
@@ -94,7 +94,7 @@ Enhanced student satisfaction and project success rate
 
 (Add screenshots of login page, dashboard, allocation result here)
 
-🧑‍🎓 Author
+**🧑‍🎓 Author**
 
 Manikandan N
 🎓 B.Sc Computer Science with Data Analytics
